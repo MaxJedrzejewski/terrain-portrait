@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
 import 'maplibre-gl/dist/maplibre-gl.css';
-import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import type { Map as MapLibreMap, StyleSpecification } from 'maplibre-gl';
 import { STR } from '../strings';
 
@@ -87,7 +86,7 @@ export default function IndexSheet({ focus, onPick }: { focus: { lat: number; lo
     let dead = false;
     import('maplibre-gl').then((maplibregl) => {
       if (dead || !box.current) return;
-      maplibregl.setWorkerUrl(workerUrl);
+      maplibregl.setWorkerUrl(`${location.origin}/maplibre/maplibre-gl-worker.mjs`);
       const m = new maplibregl.Map({
         container: box.current,
         style: STYLE,
