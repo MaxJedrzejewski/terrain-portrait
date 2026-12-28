@@ -1,0 +1,22 @@
+{
+  "name": "Giewont",
+  "lat": 49.262,
+  "lon": 19.934,
+  "tz": "Europe/Warsaw",
+  "n": 512,
+  "plateM": 5600,
+  "regionM": 7000,
+  "offset": 824.6497802734375,
+  "scale": 0.01977601089529927,
+  "moment": {
+    "date": "2021-06-12",
+    "minutes": 1110
+  },
+  "view": {
+    "azimuth": 180,
+    "elevation": 30,
+    "zoom": 1,
+    "exag": 1.7
+  },
+  "credit": "Terrain © Mapterhorn: GUGiK (Poland), DMR 5.0 (Slovakia), Copernicus GLO-30"
+}

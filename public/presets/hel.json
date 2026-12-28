@@ -1,0 +1,21 @@
+{
+  "name": "Hel Peninsula",
+  "lat": 54.6205,
+  "lon": 18.786,
+  "tz": "Europe/Warsaw",
+  "n": 512,
+  "plateM": 7000,
+  "regionM": 8750,
+  "offset": 0,
+  "scale": 0.0003290320603281971,
+  "moment": {
+    "date": "2022-08-03",
+    "minutes": 1150
+  },
+  "view": {
+    "azimuth": 45,
+    "elevation": 45,
+    "zoom": 1
+  },
+  "credit": "Terrain © Mapterhorn: GUGiK (Poland), Copernicus GLO-30"
+}

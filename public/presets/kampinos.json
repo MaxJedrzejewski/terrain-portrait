@@ -1,0 +1,21 @@
+{
+  "name": "Kampinos",
+  "lat": 52.317,
+  "lon": 20.565,
+  "tz": "Europe/Warsaw",
+  "n": 512,
+  "plateM": 4600,
+  "regionM": 5750,
+  "offset": 71,
+  "scale": 0.00045681848145462584,
+  "moment": {
+    "date": "2023-10-14",
+    "minutes": 1000
+  },
+  "view": {
+    "azimuth": 0,
+    "elevation": 42,
+    "zoom": 1
+  },
+  "credit": "Terrain © Mapterhorn: GUGiK (Poland), Copernicus GLO-30"
+}

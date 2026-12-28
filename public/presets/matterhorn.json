@@ -1,0 +1,21 @@
+{
+  "name": "Matterhorn",
+  "lat": 45.9763,
+  "lon": 7.6586,
+  "tz": "Europe/Zurich",
+  "n": 512,
+  "plateM": 7600,
+  "regionM": 9500,
+  "offset": 1822.9361572265625,
+  "scale": 0.040362644290145536,
+  "moment": {
+    "date": "2022-07-20",
+    "minutes": 435
+  },
+  "view": {
+    "azimuth": 225,
+    "elevation": 42,
+    "zoom": 1
+  },
+  "credit": "Terrain © Mapterhorn: swissALTI3D (swisstopo), Regione Valle d’Aosta, Copernicus GLO-30"
+}
