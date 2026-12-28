@@ -47,7 +47,8 @@ Limits:
 
 - Only loaded terrain (the plate plus a 12% margin on each side) casts shadows, so a far peak cannot shade the frame.
 - Sea and ground at or below sea level print as bare paper with a few lines. Inland lakes appear as calm lines.
-- Elevation services are free and without uptime guarantees. The four starting places are bundled and do not need them.
+- Elevation and search services are free and without uptime guarantees. The four starting places are bundled and do not need them. When Photon refuses a request, search falls back to Open-Meteo, which knows towns better than peaks.
+- Riso, sound, shareable links and a pen-drawing replay are not in this release.
 
 ## Data and credits
 
